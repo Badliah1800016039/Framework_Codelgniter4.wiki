@@ -78,5 +78,13 @@ login.php
 
 15. Klik buat akun pada tampilan login lalu isi nama, email dan pass klik daftar
 
+![Capture16](https://user-images.githubusercontent.com/62325591/87173004-f716dc00-c289-11ea-919a-14146b6769ec.PNG)
+
+16. Setelah itu daftar dengan memasukan nama depan, nama belakang, email dan password jika sudah berhasil di daftar maka pada database secara otomatis akan langsung masuk datanya.
+
+17. Kemudian login menggunakan email dan passwor jika password dan email benar maka akan muncul seperti gambar berikut.
+
+18. Jika salah maka muncul seperti gambar berikut
+
 
 
