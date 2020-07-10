@@ -50,8 +50,6 @@ login.php
 
 10. Buka controllers lalu buka file baru dengan nama user.php kemudian buka views > templates > buka content.php ketik script seperti gambar dibawah ini
 
-![Capture10 1](https://user-images.githubusercontent.com/62325591/87170638-73a7bb80-c286-11ea-859a-7d80afe2d2f8.PNG)
-
 ![Capture10 2](https://user-images.githubusercontent.com/62325591/87170640-74405200-c286-11ea-823f-8441d39e9397.PNG)
 
 11. Buka views > templates > buka wrapper.php tulis juga scriptnya seperti gambar dibawah ini
@@ -84,7 +82,10 @@ login.php
 
 17. Kemudian login menggunakan email dan passwor jika password dan email benar maka akan muncul seperti gambar berikut.
 
+![Capture17](https://user-images.githubusercontent.com/62325591/87173605-ddc25f80-c28a-11ea-9dac-fa0c12393a05.PNG)
+
 18. Jika salah maka muncul seperti gambar berikut
 
+![Capture18](https://user-images.githubusercontent.com/62325591/87173596-dc913280-c28a-11ea-99c2-a296ed0fb167.PNG)
 
 
