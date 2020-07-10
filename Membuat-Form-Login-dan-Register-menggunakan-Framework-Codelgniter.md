@@ -68,8 +68,15 @@ login.php
 
 ![Capture13](https://user-images.githubusercontent.com/62325591/87170646-760a1580-c286-11ea-8401-6ab2816862b1.PNG)
 
-14. ....
+14. Maka tampilan pada localhost/login/public/ seperti gambar dibawah ini
+
+![Capture15](https://user-images.githubusercontent.com/62325591/87172649-6809c400-c289-11ea-978d-ac1a23036472.PNG)
 
 15. Kemudian untuk pembuatan registes, buka login > public > template > pages > buka file auth-register.html kemudian copy scriptnya dan paste pada file register.php, buka controllers kemudia buka file user.php dan ketikan script untuk pembuatan register. Dari line 18 sampai 45.
+
 ![Capture14](https://user-images.githubusercontent.com/62325591/87170647-760a1580-c286-11ea-86f0-17ebf1533ad4.PNG)
+
+15. Klik buat akun pada tampilan login lalu isi nama, email dan pass klik daftar
+
+
 
